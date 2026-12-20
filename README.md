@@ -4,7 +4,7 @@ A Flask web application built with Python, HTML, and CSS, developed in GitHub Co
 
 For model experiments, training pipelines, and published results, see:
 - **Final Year Project (Repository):** https://github.com/SimranS22/Heart-Disease-Prediction-Model-SurTech
-- **Research Code & Chapter Notes:** https://github.com/SimranS22/Heart_Disease_Prediction_by_Machine_Learning/tree/main
+- **Research Code & Chapter Notes:** https://github.com/SimranS22/Heart_Disease_Prediction_by_Machine_Learning
 
 ### Demo 
 
