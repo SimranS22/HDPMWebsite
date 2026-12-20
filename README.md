@@ -4,7 +4,9 @@ Welcome to the Heart Disease Prediction Website! This project leverages **Flask*
 
 This tool provides a user-friendly interface for inputting health parameters and utilizes a machine learning model to predict the probability of heart disease.  
 
-For more details on how we developed the heart disease prediction model, please refer to the following link: https://github.com/SimranS22/Heart-Disease-Prediction-Model-SurTech
+For more details on how we developed the heart disease prediction models, please refer to the following links: 
+- **Final Year Project**: https://github.com/SimranS22/Heart-Disease-Prediction-Model-SurTech
+- **Research Publication**: https://github.com/SimranS22/Heart_Disease_Prediction_by_Machine_Learning/tree/main
 
 ### Demo 
 
